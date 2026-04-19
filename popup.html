@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VS Citation</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <span class="logo">VS Citation</span>
+      <span class="tagline">Cite any webpage</span>
+    </header>
+
+    <div id="status-bar" class="status hidden"></div>
+
+    <section id="fields">
+      <label>
+        <span class="label-text">Title</span>
+        <input type="text" id="f-title" placeholder="Page title" />
+      </label>
+      <label>
+        <span class="label-text">Author</span>
+        <input type="text" id="f-author" placeholder="Last, First  (or First Last)" />
+      </label>
+      <label>
+        <span class="label-text">Date</span>
+        <input type="text" id="f-date" placeholder="YYYY-MM-DD" />
+      </label>
+      <label>
+        <span class="label-text">Publisher / Site</span>
+        <input type="text" id="f-publisher" placeholder="Publisher or website name" />
+      </label>
+      <label>
+        <span class="label-text">URL</span>
+        <input type="text" id="f-url" placeholder="https://..." />
+      </label>
+    </section>
+
+    <section id="format-selector">
+      <span class="section-label">Format</span>
+      <div class="radio-group">
+        <label class="radio-label"><input type="radio" name="fmt" value="apa" checked /> APA</label>
+        <label class="radio-label"><input type="radio" name="fmt" value="mla" /> MLA</label>
+        <label class="radio-label"><input type="radio" name="fmt" value="chicago" /> Chicago</label>
+        <label class="radio-label"><input type="radio" name="fmt" value="ieee" /> IEEE</label>
+      </div>
+    </section>
+
+    <section id="output-section">
+      <div class="output-header">
+        <span class="section-label">Citation</span>
+        <button id="copy-btn" disabled>Copy</button>
+      </div>
+      <textarea id="citation-output" readonly placeholder="Citation will appear here…"></textarea>
+    </section>
+
+    <div id="error-msg" class="error hidden"></div>
+  </div>
+
+  <script src="lib/citation.min.js"></script>
+  <script src="lib/cite-init.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
