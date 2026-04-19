@@ -7,8 +7,8 @@
 body {
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: 13px;
-  background: #1e1e2e;
-  color: #cdd6f4;
+  background: #1A1B1E;
+  color: #E0E2E8;
   width: 380px;
   min-height: 460px;
 }
@@ -20,38 +20,38 @@ body {
   gap: 10px;
 }
 
-/* ── Header ─────────────────────────────────────── */
+/* -- Header ------------------------------------------------- */
 header {
   display: flex;
   align-items: baseline;
   gap: 8px;
   padding-bottom: 10px;
-  border-bottom: 1px solid #313244;
+  border-bottom: 1px solid #2D2F33;
 }
 
 .logo {
   font-size: 15px;
   font-weight: 700;
-  color: #89b4fa;
+  color: #4A9EFF;
   letter-spacing: 0.3px;
 }
 
 .tagline {
   font-size: 11px;
-  color: #6c7086;
+  color: #6B7180;
 }
 
-/* ── Status bar ─────────────────────────────────── */
+/* -- Status bar --------------------------------------------- */
 .status {
   padding: 5px 9px;
-  background: #1c3a2e;
-  border: 1px solid #a6e3a1;
+  background: #0F1E17;
+  border: 1px solid #3DD68C;
   border-radius: 5px;
   font-size: 11px;
-  color: #a6e3a1;
+  color: #3DD68C;
 }
 
-/* ── Fields ─────────────────────────────────────── */
+/* -- Fields ------------------------------------------------- */
 #fields {
   display: flex;
   flex-direction: column;
@@ -67,33 +67,32 @@ label {
 .label-text {
   font-size: 10px;
   font-weight: 600;
-  color: #7f849c;
+  color: #6B7180;
   text-transform: uppercase;
   letter-spacing: 0.6px;
 }
 
 input[type="text"] {
   padding: 6px 9px;
-  background: #181825;
-  border: 1px solid #313244;
+  background: #131416;
+  border: 1px solid #2D2F33;
   border-radius: 5px;
-  color: #cdd6f4;
+  color: #E0E2E8;
   font-size: 12.5px;
   font-family: inherit;
   outline: none;
-  transition: border-color 0.15s, background 0.15s;
+  transition: border-color 0.15s;
 }
 
 input[type="text"]:focus {
-  border-color: #89b4fa;
-  background: #1e1e2e;
+  border-color: #4A9EFF;
 }
 
 input[type="text"]::placeholder {
-  color: #45475a;
+  color: #3D4048;
 }
 
-/* ── Format selector ────────────────────────────── */
+/* -- Format selector ---------------------------------------- */
 #format-selector {
   display: flex;
   flex-direction: column;
@@ -103,7 +102,7 @@ input[type="text"]::placeholder {
 .section-label {
   font-size: 10px;
   font-weight: 600;
-  color: #7f849c;
+  color: #6B7180;
   text-transform: uppercase;
   letter-spacing: 0.6px;
 }
@@ -118,27 +117,26 @@ input[type="text"]::placeholder {
   align-items: center;
   gap: 5px;
   padding: 5px 10px;
-  background: #181825;
-  border: 1px solid #313244;
+  background: #131416;
+  border: 1px solid #2D2F33;
   border-radius: 5px;
   font-size: 12px;
-  color: #cdd6f4;
+  color: #E0E2E8;
   cursor: pointer;
-  transition: border-color 0.15s, background 0.15s;
+  transition: border-color 0.15s;
   user-select: none;
   flex: 1;
   justify-content: center;
 }
 
 .radio-label:hover {
-  border-color: #585b70;
-  background: #1e1e2e;
+  border-color: #454850;
 }
 
 .radio-label:has(input:checked) {
-  border-color: #89b4fa;
-  background: #1a2540;
-  color: #89b4fa;
+  border-color: #4A9EFF;
+  background: #162135;
+  color: #4A9EFF;
   font-weight: 600;
 }
 
@@ -146,7 +144,7 @@ input[type="radio"] {
   display: none;
 }
 
-/* ── Output ─────────────────────────────────────── */
+/* -- Output ------------------------------------------------- */
 #output-section {
   display: flex;
   flex-direction: column;
@@ -163,10 +161,10 @@ input[type="radio"] {
   width: 100%;
   height: 95px;
   padding: 9px;
-  background: #181825;
-  border: 1px solid #313244;
+  background: #131416;
+  border: 1px solid #2D2F33;
   border-radius: 5px;
-  color: #cdd6f4;
+  color: #E0E2E8;
   font-size: 12px;
   font-family: 'Georgia', 'Times New Roman', serif;
   line-height: 1.55;
@@ -176,13 +174,13 @@ input[type="radio"] {
 }
 
 #citation-output:focus {
-  border-color: #585b70;
+  border-color: #454850;
 }
 
 #copy-btn {
   padding: 4px 16px;
-  background: #89b4fa;
-  color: #1e1e2e;
+  background: #4A9EFF;
+  color: #1A1B1E;
   border: none;
   border-radius: 5px;
   font-size: 12px;
@@ -194,7 +192,7 @@ input[type="radio"] {
 }
 
 #copy-btn:hover:not(:disabled) {
-  background: #b4befe;
+  background: #6AB4FF;
 }
 
 #copy-btn:active:not(:disabled) {
@@ -206,24 +204,24 @@ input[type="radio"] {
   cursor: not-allowed;
 }
 
-/* ── Error ──────────────────────────────────────── */
+/* -- Error -------------------------------------------------- */
 .error {
   padding: 6px 9px;
-  background: #2d1622;
-  border: 1px solid #f38ba8;
+  background: #1F1114;
+  border: 1px solid #FC5C65;
   border-radius: 5px;
   font-size: 11px;
-  color: #f38ba8;
+  color: #FC5C65;
   line-height: 1.4;
 }
 
-/* ── Utility ────────────────────────────────────── */
+/* -- Utility ----------------------------------------------- */
 .hidden {
   display: none !important;
 }
 
-/* ── Loading shimmer on output ──────────────────── */
+/* -- Loading state ----------------------------------------- */
 #citation-output.loading {
-  color: #45475a;
-  border-color: #45475a;
+  color: #3D4048;
+  border-color: #2D2F33;
 }
