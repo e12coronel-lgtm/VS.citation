@@ -89,8 +89,11 @@ function getFieldValues() {
 
 function populateFields(meta) {
   if (!meta) return;
+  const authorStr = Array.isArray(meta.authors)
+    ? meta.authors.join(' and ')
+    : (meta.author || '');
   document.getElementById('f-title').value     = meta.title     || '';
-  document.getElementById('f-author').value    = meta.author    || '';
+  document.getElementById('f-author').value    = authorStr;
   document.getElementById('f-date').value      = meta.date      || '';
   document.getElementById('f-publisher').value = meta.publisher || '';
   document.getElementById('f-url').value       = meta.url       || '';
@@ -113,7 +116,7 @@ async function ensureCSLTemplate(styleDef) {
 
 function buildCSLData(fields) {
   const data = {
-    id:   'vs-citation-1',
+    id:   'togurt-easycite-1',
     type: 'webpage',
     title: fields.title || 'Untitled',
     URL:   fields.url   || '',
