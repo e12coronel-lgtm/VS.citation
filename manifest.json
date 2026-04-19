@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "VS Citation",
+  "name": "Togurt EasyCite",
   "version": "1.0.0",
   "description": "Generate APA, MLA, Chicago, and IEEE citations from any webpage.",
   "icons": {
